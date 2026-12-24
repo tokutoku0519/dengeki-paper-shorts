@@ -18,6 +18,7 @@ YouTubeチャンネル「電撃グランプリ」の論文解説ショート動�
 - **P001** 出典: [Bridges et al. (2024) Nature 627, 572–578](https://doi.org/10.1038/s41586-024-07126-4)。装置の図は同論文 Fig. 1a を拡大・加工(CC BY 4.0)。写真: [Iwan Gabovitch](https://commons.wikimedia.org/wiki/File:Bombus_terrestris_taking_nectar.jpg)(パブリックドメイン)、[Marco Almbauer](https://commons.wikimedia.org/wiki/File:Erdhummel_(Bombus_terrestris)2.jpg)(CC0)、[5snake5](https://commons.wikimedia.org/wiki/File:Pieris_japonica_-_Lavendelheide,_mit_Bombus_terrestris_-_Dunkle_Erdhummel_(2).jpg)(CC0)
 - **P002** 出典: [Wilson et al. (2014) Science 345, 75–77](https://doi.org/10.1126/science.1250830)
 - **P003** 出典: [Doshi & Hauser (2024) Science Advances 10, eadn5290](https://doi.org/10.1126/sciadv.adn5290)。写真: [Thomas Lefebvre / Unsplash](https://commons.wikimedia.org/wiki/File:Typing_on_a_mac_(Unsplash).jpg)(CC0)
+- **P004** 出典: [Yang et al. (2021) Soft Matter 17, 475–488](https://doi.org/10.1039/D0SM01230K)。映像はすべて自作イラスト
 - **P007** 出典: [Dacke et al. (2013) Current Biology 23, 298–300](https://doi.org/10.1016/j.cub.2012.12.034)
 - **P010** 出典: [Kojima et al. (2019) PLoS ONE 14(10), e0223447](https://doi.org/10.1371/journal.pone.0223447)。牛の写真は同論文 Fig. 1 をトリミング・合成(CC BY 4.0)
 - **P011** 出典: [Saito et al. (2019) Scientific Reports 9, 5394](https://doi.org/10.1038/s41598-019-40616-4)
