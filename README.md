@@ -25,5 +25,6 @@ YouTubeチャンネル「電撃グランプリ」の論文解説ショート動�
 - **P016** 出典: [Simons & Chabris (1999) Perception 28(9), 1059–1074](https://doi.org/10.1068/p281059)、[Wallisch et al. (2023) PNAS 120(22), e2214930120](https://doi.org/10.1073/pnas.2214930120)。映像はすべて自作イラスト
 - **P019** 出典: [Mastroianni et al. (2021) PNAS 118(10), e2011809118](https://doi.org/10.1073/pnas.2011809118)
 - **P026** 出典: [Robertson et al. (2023) Nature Human Behaviour 7, 812–822](https://doi.org/10.1038/s41562-023-01538-4)
+- **P027** 出典: [Park et al. (2023) Generative Agents, UIST '23](https://doi.org/10.1145/3586183.3606763)。映像はすべて自作イラスト
 - **P028** 出典: [Porter & Machery (2024) Scientific Reports 14, 26133](https://doi.org/10.1038/s41598-024-76900-1)
 - **P036** 出典: [Mabuchi et al. (2012) Tribology Online 7(3), 147–151](https://doi.org/10.2474/trol.7.147)。写真: [Simon Speed](https://commons.wikimedia.org/wiki/File:BananaSkin.JPG)(CC0)
