@@ -69,5 +69,5 @@ function frame(c,V,label,credit){// 固定UI
  if(label){c.font=F(24,700);const w=c.measureText(label).width+28;rr(c,1024-w,106,w,40,8,'rgba(10,18,32,.85)','#6d7f98',2);T(c,label,1024-w/2,127,24,'#dfe7f2',{st:0,w:700})}
  const b=c.createLinearGradient(0,1354,0,1920);b.addColorStop(0,'#0a1322');b.addColorStop(.42,'#0a1322');b.addColorStop(1,'#13233c');c.fillStyle=b;c.fillRect(0,1354,W,566);c.fillStyle=G;c.fillRect(0,1350,W,6);
  for(let i=0;i<6;i++){c.save();c.globalAlpha=.05;bolt(c,120+i*170,1780+(i%2)*40,1.1,G,null);c.restore()}
- if(credit){T(c,credit,1056,1328,22,'#e6edf7',{a:'right',w:700,st:5})}}
+ if(credit){T(c,credit,1056,1322,30,'#e6edf7',{a:'right',w:700,st:5})}}
 module.exports={createCanvas,loadImage,W,H,G,WH,NV,BL,RD,GY,PN,GR,cl,ez,p,pop,mix,F,T,rr,ci,el,ln,at,al,bolt,arrow,cross,check,tag,bg,photo,pict,person,room,clock,button,paper,stars,cap,frame};
