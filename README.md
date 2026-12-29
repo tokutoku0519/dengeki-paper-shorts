@@ -21,6 +21,7 @@ YouTubeチャンネル「電撃グランプリ」の論文解説ショート動�
 - **P004** 出典: [Yang et al. (2021) Soft Matter 17, 475–488](https://doi.org/10.1039/D0SM01230K)。映像はすべて自作イラスト
 - **P006** 出典: [Marzluff et al. (2010) Animal Behaviour 79, 699–707](https://doi.org/10.1016/j.anbehav.2009.12.022)。映像はすべて自作イラスト
 - **P007** 出典: [Dacke et al. (2013) Current Biology 23, 298–300](https://doi.org/10.1016/j.cub.2012.12.034)
+- **P009** 出典: [Galpayage Dona et al. (2022) Animal Behaviour 194, 239–251](https://doi.org/10.1016/j.anbehav.2022.08.013)。映像はすべて自作イラスト
 - **P010** 出典: [Kojima et al. (2019) PLoS ONE 14(10), e0223447](https://doi.org/10.1371/journal.pone.0223447)。牛の写真は同論文 Fig. 1 をトリミング・合成(CC BY 4.0)
 - **P011** 出典: [Saito et al. (2019) Scientific Reports 9, 5394](https://doi.org/10.1038/s41598-019-40616-4)
 - **P016** 出典: [Simons & Chabris (1999) Perception 28(9), 1059–1074](https://doi.org/10.1068/p281059)、[Wallisch et al. (2023) PNAS 120(22), e2214930120](https://doi.org/10.1073/pnas.2214930120)。映像はすべて自作イラスト
