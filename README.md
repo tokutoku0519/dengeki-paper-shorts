@@ -32,6 +32,7 @@ YouTubeチャンネル「電撃グランプリ」の論文解説ショート動�
 - **P027** 出典: [Park et al. (2023) Generative Agents, UIST '23](https://doi.org/10.1145/3586183.3606763)。映像はすべて自作イラスト
 - **P028** 出典: [Porter & Machery (2024) Scientific Reports 14, 26133](https://doi.org/10.1038/s41598-024-76900-1)
 - **P029** 出典: [Nightingale & Farid (2022) PNAS 119(8), e2120481119](https://doi.org/10.1073/pnas.2120481119)、[Miller et al. (2023) Psychological Science 34(12), 1390–1403](https://doi.org/10.1177/09567976231207095)。顔をふくめ、映像はすべて自作イラスト
+- **P030** 出典: [Awad et al. (2018) Nature 563, 59–64](https://doi.org/10.1038/s41586-018-0637-6)、[Bigman & Gray (2020) Nature 579, E1–E2](https://doi.org/10.1038/s41586-020-1987-4)、[Awad et al. (2020) Reply, Nature](https://doi.org/10.1038/s41586-020-1988-3)。映像はすべて自作イラスト
 - **P033** 出典: [Kareklas et al. (2013) Biology Letters 9(2), 20120999](https://doi.org/10.1098/rsbl.2012.0999)、[Haseleu et al. (2014) PLoS ONE 9(1), e84949](https://doi.org/10.1371/journal.pone.0084949)、[Davis (2021) PLoS ONE 16(7), e0253185](https://doi.org/10.1371/journal.pone.0253185)。映像はすべて自作イラスト
 - **P034** 出典: [Heisser et al. (2018) PNAS 115(35), 8665–8670](https://doi.org/10.1073/pnas.1802831115)。背景: [Audoly & Neukirch (2005) Physical Review Letters 95, 095505](https://doi.org/10.1103/PhysRevLett.95.095505)。映像はすべて自作イラスト
 - **P036** 出典: [Mabuchi et al. (2012) Tribology Online 7(3), 147–151](https://doi.org/10.2474/trol.7.147)。写真: [Simon Speed](https://commons.wikimedia.org/wiki/File:BananaSkin.JPG)(CC0)
