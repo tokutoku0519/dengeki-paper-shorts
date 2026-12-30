@@ -26,6 +26,7 @@ YouTubeチャンネル「電撃グランプリ」の論文解説ショート動�
 - **P011** 出典: [Saito et al. (2019) Scientific Reports 9, 5394](https://doi.org/10.1038/s41598-019-40616-4)
 - **P016** 出典: [Simons & Chabris (1999) Perception 28(9), 1059–1074](https://doi.org/10.1068/p281059)、[Wallisch et al. (2023) PNAS 120(22), e2214930120](https://doi.org/10.1073/pnas.2214930120)。映像はすべて自作イラスト
 - **P017** 出典: [Epley & Schroeder (2014) Journal of Experimental Psychology: General 143(5)](https://doi.org/10.1037/a0037323)、[Schroeder, Lyons & Epley (2021) Hello, stranger?(同誌)](https://pubmed.ncbi.nlm.nih.gov/34618536/)。映像はすべて自作イラスト
+- **P018** 出典: [Dunn, Aknin & Norton (2008) Science 319, 1687–1688](https://doi.org/10.1126/science.1150952)、[Kim et al. (2022) PLoS ONE 17(9), e0272434](https://doi.org/10.1371/journal.pone.0272434)、[Aknin et al. (2020) Journal of Personality and Social Psychology 119(2), e15–e26](https://doi.org/10.1037/pspa0000191)。映像はすべて自作イラスト
 - **P019** 出典: [Mastroianni et al. (2021) PNAS 118(10), e2011809118](https://doi.org/10.1073/pnas.2011809118)
 - **P026** 出典: [Robertson et al. (2023) Nature Human Behaviour 7, 812–822](https://doi.org/10.1038/s41562-023-01538-4)
 - **P027** 出典: [Park et al. (2023) Generative Agents, UIST '23](https://doi.org/10.1145/3586183.3606763)。映像はすべて自作イラスト
