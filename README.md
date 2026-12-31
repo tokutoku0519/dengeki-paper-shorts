@@ -24,6 +24,7 @@ YouTubeチャンネル「電撃グランプリ」の論文解説ショート動�
 - **P009** 出典: [Galpayage Dona et al. (2022) Animal Behaviour 194, 239–251](https://doi.org/10.1016/j.anbehav.2022.08.013)。映像はすべて自作イラスト
 - **P010** 出典: [Kojima et al. (2019) PLoS ONE 14(10), e0223447](https://doi.org/10.1371/journal.pone.0223447)。牛の写真は同論文 Fig. 1 をトリミング・合成(CC BY 4.0)
 - **P011** 出典: [Saito et al. (2019) Scientific Reports 9, 5394](https://doi.org/10.1038/s41598-019-40616-4)
+- **P013** 出典: [Humphrey et al. (2020) Scientific Reports 10, 16503](https://doi.org/10.1038/s41598-020-73426-0)。映像はすべて自作イラスト
 - **P016** 出典: [Simons & Chabris (1999) Perception 28(9), 1059–1074](https://doi.org/10.1068/p281059)、[Wallisch et al. (2023) PNAS 120(22), e2214930120](https://doi.org/10.1073/pnas.2214930120)。映像はすべて自作イラスト
 - **P017** 出典: [Epley & Schroeder (2014) Journal of Experimental Psychology: General 143(5)](https://doi.org/10.1037/a0037323)、[Schroeder, Lyons & Epley (2021) Hello, stranger?(同誌)](https://pubmed.ncbi.nlm.nih.gov/34618536/)。映像はすべて自作イラスト
 - **P018** 出典: [Dunn, Aknin & Norton (2008) Science 319, 1687–1688](https://doi.org/10.1126/science.1150952)、[Kim et al. (2022) PLoS ONE 17(9), e0272434](https://doi.org/10.1371/journal.pone.0272434)、[Aknin et al. (2020) Journal of Personality and Social Psychology 119(2), e15–e26](https://doi.org/10.1037/pspa0000191)。映像はすべて自作イラスト
