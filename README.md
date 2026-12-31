@@ -36,3 +36,4 @@ YouTubeチャンネル「電撃グランプリ」の論文解説ショート動�
 - **P033** 出典: [Kareklas et al. (2013) Biology Letters 9(2), 20120999](https://doi.org/10.1098/rsbl.2012.0999)、[Haseleu et al. (2014) PLoS ONE 9(1), e84949](https://doi.org/10.1371/journal.pone.0084949)、[Davis (2021) PLoS ONE 16(7), e0253185](https://doi.org/10.1371/journal.pone.0253185)。映像はすべて自作イラスト
 - **P034** 出典: [Heisser et al. (2018) PNAS 115(35), 8665–8670](https://doi.org/10.1073/pnas.1802831115)。背景: [Audoly & Neukirch (2005) Physical Review Letters 95, 095505](https://doi.org/10.1103/PhysRevLett.95.095505)。映像はすべて自作イラスト
 - **P036** 出典: [Mabuchi et al. (2012) Tribology Online 7(3), 147–151](https://doi.org/10.2474/trol.7.147)。写真: [Simon Speed](https://commons.wikimedia.org/wiki/File:BananaSkin.JPG)(CC0)
+- **P037** 出典: [Kraus et al. (2017) Nature Astronomy 1, 606–611](https://doi.org/10.1038/s41550-017-0219-9)、[Frost et al. (2024) Nature Astronomy](https://doi.org/10.1038/s41550-023-02147-x)。映像はすべて自作イラスト
