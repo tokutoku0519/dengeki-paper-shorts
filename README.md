@@ -29,6 +29,7 @@ YouTubeチャンネル「電撃グランプリ」の論文解説ショート動�
 - **P017** 出典: [Epley & Schroeder (2014) Journal of Experimental Psychology: General 143(5)](https://doi.org/10.1037/a0037323)、[Schroeder, Lyons & Epley (2021) Hello, stranger?(同誌)](https://pubmed.ncbi.nlm.nih.gov/34618536/)。映像はすべて自作イラスト
 - **P018** 出典: [Dunn, Aknin & Norton (2008) Science 319, 1687–1688](https://doi.org/10.1126/science.1150952)、[Kim et al. (2022) PLoS ONE 17(9), e0272434](https://doi.org/10.1371/journal.pone.0272434)、[Aknin et al. (2020) Journal of Personality and Social Psychology 119(2), e15–e26](https://doi.org/10.1037/pspa0000191)。映像はすべて自作イラスト
 - **P019** 出典: [Mastroianni et al. (2021) PNAS 118(10), e2011809118](https://doi.org/10.1073/pnas.2011809118)
+- **P020** 出典: [Radvansky, Krawietz & Tamplin (2011) Quarterly Journal of Experimental Psychology 64(8), 1632–1645](https://doi.org/10.1080/17470218.2011.571267)、[McFadyen et al. (2021) BMC Psychology 9, 41](https://doi.org/10.1186/s40359-021-00536-3)。映像はすべて自作イラスト
 - **P026** 出典: [Robertson et al. (2023) Nature Human Behaviour 7, 812–822](https://doi.org/10.1038/s41562-023-01538-4)
 - **P027** 出典: [Park et al. (2023) Generative Agents, UIST '23](https://doi.org/10.1145/3586183.3606763)。映像はすべて自作イラスト
 - **P028** 出典: [Porter & Machery (2024) Scientific Reports 14, 26133](https://doi.org/10.1038/s41598-024-76900-1)
